@@ -1,7 +1,9 @@
 {
   "'Recover Account'": "'계정 복구'",
   "Invalid Recovery Key": "잘못된 복구 키",
-  "<div>The Recovery Key provided did not match any known account. Please ensure each word is spelled correctly and is entered in the correct order.</div>": "<div>입력한 복구 키와 일치하는 계정이 없습니다. 각 단어의 철자와 순서가 정확한지 확인하세요.</div>",
+  "'The Recovery Key provided did not match any known account. Please ensure each word is spelled correctly and is entered in the correct order.'": "'입력한 복구 키와 일치하는 계정이 없습니다. 각 단어의 철자와 순서가 정확한지 확인하세요.'",
   ">Try Again</button>": ">다시 시도</button>",
-  "Log In From Another Device": "다른 기기에서 로그인"
+  "Log In From Another Device": "다른 기기에서 로그인",
+  "'Recovery Unavailable'": "'지금은 복구할 수 없음'",
+  "'Your account could not be recovered right now. This is not a problem with your Recovery Key. Please try again in a moment.'": "'지금은 계정을 복구할 수 없습니다. 복구 키에는 문제가 없습니다. 잠시 후 다시 시도하세요.'"
 }
