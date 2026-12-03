@@ -80,6 +80,14 @@ module.exports = {
       "    __ko.account.bindDownload(this);\n",
     ],
   ],
+  // The Performance Review, ticker and Journal look their words up by key
+  // (js/i18n/Copy.js). Korean is ko/copy/, through the runtime, and it is the
+  // page's language whatever the browser's: the Journal reads
+  // /data/journal/ko/ (ko/public/data/journal/ko/).
+  'js/i18n/Copy.js': [
+    ['  en: {...enUi, ...enObjectives, ...enSequences},\n};', '  en: {...enUi, ...enObjectives, ...enSequences},\n  ko: __ko.copy,\n};'],
+    ["const language = (globalThis.navigator?.language ?? 'en').slice(0, 2).toLowerCase();", "const language = 'ko';"],
+  ],
   'js/telemetry/OnboardingTelemetry.js': [
     // Guilds accept only ASCII here (RegexPattern::SLUG): 구조체, romanized.
     ["ONBOARDING_INTERFACE_NAME = 'structs-webapp'", "ONBOARDING_INTERFACE_NAME = 'gujoche'"],

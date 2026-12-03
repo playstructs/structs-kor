@@ -1,0 +1,26 @@
+{
+  "$keep": [
+    "Command Ship",
+    "Ore Extractor",
+    "Ore Refinery",
+    "Orbital Shield Generator",
+    "Jamming Satellite",
+    "Ore Bunker",
+    "Planetary Defense Cannon",
+    "Field Generator",
+    "Continental Power Plant",
+    "World Engine",
+    "Battleship",
+    "Starfighter",
+    "Frigate",
+    "Pursuit Fighter",
+    "Stealth Bomber",
+    "High Altitude Interceptor",
+    "Mobile Artillery",
+    "Tank",
+    "SAM Launcher",
+    "Cruiser",
+    "Destroyer",
+    "Submersible"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "howto.fleet-structs",
+  "title": "함대 구조체",
+  "blocks": [
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/tank-icon.png",
+      "width": 32,
+      "text": "**함대 구조체**는 탱크나 전함처럼 함대를 이루는 전투 기계입니다."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/fleet.png",
+      "width": 36,
+      "text": "함대 구조체는 **함대 칸**에 배치할 수 있습니다. 칸을 선택하면 그곳에 배치할 수 있는 구조체를 볼 수 있습니다."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cmd-icon.png",
+      "width": 32,
+      "text": "**지휘함**이 행성을 떠나거나 습격에 나서면 함대도 함께 갑니다. 행성 구조체는 남습니다."
+    }
+  ]
+}

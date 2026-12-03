@@ -1,0 +1,62 @@
+{
+  "id": "howto.raids-offense",
+  "title": "습격: 공격",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "함대 메뉴에서 언제든 습격을 개시할 수 있습니다. 습격으로 적 플레이어의 알파 광석을 훔치세요."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/fleet.png",
+      "width": 36,
+      "text": "습격 중에는 함대가 적 행성으로 떠나므로 내 알파 기지는 **무방비** 상태가 됩니다."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-ore.png",
+      "width": 36,
+      "text": "적이 보유한 **알파 광석**은 모두 습격으로 빼앗을 수 있습니다."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cmd-icon.png",
+      "width": 32,
+      "text": "**지휘함**을 지키세요. 지휘함이 파괴되면 전투에서 패배하고 빈손으로 퇴각합니다."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/enemy-shield-health.png",
+      "width": 36,
+      "text": "적 지휘함을 파괴하면 적 **행성 방어력**의 **돌파**가 시작됩니다. 카운트다운이 0이 되면 전투에서 승리하고 적의 광석을 확보합니다."
+    },
+    {
+      "type": "p",
+      "text": "습격 중에 적의 광석은 적 **지휘함**과 **행성 방어력**이 지킵니다. 적 지휘함을 파괴하세요! 주둔 중인 지휘함이 없을 때만 행성 방어력을 돌파할 수 있습니다."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/enemy-secure.png",
+      "width": 72,
+      "text": "적 지휘함이 주둔 중인 한 적의 행성 방어력은 안전 상태이며 돌파당하지 않습니다."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/enemy-vulnerable.png",
+      "width": 72,
+      "text": "적 지휘함이 출격 중이거나 파괴되면 적의 방어력은 **취약** 상태가 됩니다."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/enemy-breach.png",
+      "width": 72,
+      "text": "적의 방어력이 취약하면 아군 병력이 자동으로 돌파를 시작합니다. 카운트다운이 0이 되면 적의 광석을 훔칩니다!"
+    }
+  ]
+}

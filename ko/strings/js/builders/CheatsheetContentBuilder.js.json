@@ -21,8 +21,8 @@
   "'Refinery Active'": "'정제소 가동 중'",
   "<div>${oreRefining} Ore refining.</div>": "<div>정제 중인 광석: ${oreRefining}</div>",
   "'Power Generation'": "'전력 생산'",
-  "Alpha Matter: ${dataset.fuel}<br>": "알파 매터: ${dataset.fuel}<br>",
-  "Power Generation: ${this.numberFormatter.format(dataset.energy)}": "전력 생산: ${this.numberFormatter.format(dataset.energy)}",
+  "Alpha Matter: ${grams}<br>": "알파 매터: ${grams}<br>",
+  "Power Generation: ${watts}": "전력 생산: ${watts}",
   "CMD Ship on station.<br>": "지휘함이 주둔 중입니다.<br>",
   "Planetary Defenses are secured.": "행성 방어가 안전합니다.",
   "<div>Projected Breach Time:</div>": "<div>예상 돌파 시간:</div>",
@@ -60,9 +60,9 @@
   "`Ore cannot be mined or refined while enemy forces are present.`": "`적군이 있는 동안에는 광석을 채굴하거나 정제할 수 없습니다.`",
   "'Defend'": "'방어'",
   "`Blocks incoming damage and counter-attacks on behalf of another Struct.`": "`다른 구조체 대신 들어오는 피해와 반격을 막아 냅니다.`",
-  "`${this.numberFormatter.formatGrouped(headroom)} available.`": "`${this.numberFormatter.formatGrouped(headroom)} 남음.`",
-  "`${this.numberFormatter.formatGrouped(-headroom)} over.`": "`${this.numberFormatter.formatGrouped(-headroom)} 초과.`",
-  "`<br>Using ${this.numberFormatter.formatGrouped(load)} of ${this.numberFormatter.formatGrouped(capacity)} Energy. ${balance}`": "`<br>에너지 사용량 ${this.numberFormatter.formatGrouped(load)} / ${this.numberFormatter.formatGrouped(capacity)}. ${balance}`",
+  "? `${watts(headroom)} available.`": "? `${watts(headroom)} 남음.`",
+  ": `${watts(-headroom)} over.`;": ": `${watts(-headroom)} 초과.`;",
+  "return `<br>Using ${watts(load)} of ${watts(capacity)} Energy. ${balance}`;": "return `<br>에너지 사용량 ${watts(load)} / ${watts(capacity)}. ${balance}`;",
   "$keep": [
     "kW"
   ]

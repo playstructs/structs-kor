@@ -1,0 +1,48 @@
+{
+  "id": "howto.battlegrounds",
+  "title": "전장",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "각 행성 지도는 두 개 이상의 **전장**으로 이루어져 있습니다. 전장은 다음과 같습니다."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/land.png",
+      "width": 24,
+      "text": "**지상**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/water.png",
+      "width": 24,
+      "text": "**수상**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/air.png",
+      "width": 24,
+      "text": "**공중**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/space.png",
+      "width": 24,
+      "text": "**우주**"
+    },
+    {
+      "type": "p",
+      "text": "구조체마다 배치할 수 있는 전장이 정해져 있습니다. 예를 들어 탱크는 지상에만 배치할 수 있습니다."
+    },
+    {
+      "type": "p",
+      "text": "구조체의 공격 능력마다 노릴 수 있는 전장이 정해져 있습니다. 예를 들어 SAM 발사대의 RPTR 미사일은 공중과 우주만 노릴 수 있습니다. 구조체와 그 능력을 살펴보고 전장이 구조체의 역량에 어떤 영향을 주는지 파악하세요."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/battlegroundexample.png",
+      "width": 128,
+      "text": "[[예시:]] 스텔스 폭격기는 **지상**과 **수상**의 구조체를 노릴 수 있는 **공중** 유닛입니다. **공중** 유닛을 공격할 수 있는 구조체에게는 취약합니다."
+    }
+  ]
+}

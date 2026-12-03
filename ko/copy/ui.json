@@ -1,0 +1,33 @@
+{
+  "objectives.panel.title": "목표",
+  "objectives.panel.dismiss": "닫기",
+  "objectives.category.performance-review": "성과 평가",
+  "objectives.cheatsheet.title": "성과 목표",
+
+  "ticker.alpha-ore": "알파 광석 +{n}",
+  "ticker.alpha-matter": "알파 매터 +{n}",
+  "ticker.deployed": "배치 완료",
+  "ticker.objectives-updated": "목표 갱신",
+  "ticker.unlocked-howto": "게임 방법: {title}",
+  "ticker.unlocked-codex": "백과: {title}",
+  "ticker.unlocked-feature": "잠금 해제: {name}",
+
+  "journal.title": "일지",
+  "journal.codex": "백과",
+  "journal.howto": "게임 방법",
+  "journal.performance-review": "성과 평가",
+  "journal.unread": "읽지 않음 {n}",
+  "journal.new": "[신규]",
+  "journal.entry": "항목",
+  "journal.details": "상세",
+  "journal.data": "데이터",
+  "journal.subtitle.planetary-struct": "행성 구조체",
+  "journal.subtitle.fleet-struct": "함대 구조체",
+  "journal.section.basics": "기본",
+  "journal.section.combat-fundamentals": "전투 기초",
+  "journal.section.raids": "습격",
+  "journal.section.galactic-history": "은하의 역사",
+  "journal.section.science-technology": "과학과 기술",
+  "journal.section.structs-conglomerate": "구조체 연합",
+  "journal.section.struct-variants": "구조체 모델"
+}

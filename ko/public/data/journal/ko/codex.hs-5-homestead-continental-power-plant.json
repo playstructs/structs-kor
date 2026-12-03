@@ -1,0 +1,14 @@
+{
+  "id": "codex.hs-5-homestead-continental-power-plant",
+  "title": "HS-5 \"Homestead\" 대륙 발전소",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "MG-4 필드 발전기의 큰 사촌 격인 HS-5 “Homestead” 대륙 발전소는 규모가 더 크고 효율도 더 높은 알파 매터 발전기입니다."
+    },
+    {
+      "type": "p",
+      "text": "Homestead 계열 발전기는 보통 미래의 식민지로 개발 중인, 방비가 잘 갖춰진 행성에 설치됩니다. 하지만 해적의 위협에도 불구하고, 에너지 수요가 특히 클 때는 HS-5가 변방 우주에 배치되기도 합니다."
+    }
+  ]
+}

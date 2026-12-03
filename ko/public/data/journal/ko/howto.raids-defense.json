@@ -1,0 +1,68 @@
+{
+  "id": "howto.raids-defense",
+  "title": "습격: 방어",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "알파 광석을 쓸 수 있는 알파 매터로 정제하는 데는 시간이 걸리며, 그동안 알파 기지와 광석 비축량을 지켜야 합니다."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cmd-icon.png",
+      "width": 32,
+      "text": "**습격** 중에는 적 지휘함이 함대를 이끌고 알파 기지를 침공합니다."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defender-32.png",
+      "width": 32,
+      "text": "적 플레이어는 언제든 알파 기지를 습격할 수 있습니다. 핵심 구조체가 **보호받는 중**인지 확인하세요."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-ore.png",
+      "width": 36,
+      "text": "보유한 **알파 광석**은 모두 습격자에게 빼앗길 수 있습니다. 광석을 정제해 습격으로부터 지키세요."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/shield-health.png",
+      "width": 36,
+      "text": "적이 광석을 훔치려면 **행성 방어력**을 **돌파**해야 합니다."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/skull-small.png",
+      "width": 32,
+      "text": "적 지휘함을 파괴하면 습격자를 **물리쳐** 퇴각시킬 수 있습니다."
+    },
+    {
+      "type": "p",
+      "text": "습격 중에 광석은 **지휘함**과 **행성 방어력**이 지킵니다. 지휘함을 지키세요! 주둔 중인 지휘함이 없을 때만 적이 행성 방어력을 돌파할 수 있습니다."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defenses-secure.png",
+      "width": 72,
+      "text": "지휘함이 주둔 중인 한 행성 방어력은 안전 상태이며 돌파당하지 않습니다."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/breach-underway.png",
+      "width": 72,
+      "text": "지휘함이 출격 중이면 방어력은 취약 상태가 됩니다."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defenses-vulnerable.png",
+      "width": 72,
+      "text": "지휘함이 파괴되면 적의 돌파가 자동으로 시작됩니다. 카운트다운이 0이 되면 광석을 빼앗깁니다!"
+    }
+  ]
+}

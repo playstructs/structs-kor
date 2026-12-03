@@ -1,0 +1,150 @@
+{
+  "lists": {
+    "howto": [
+      {
+        "title": "기본",
+        "ids": [
+          "howto.structs-basics",
+          "howto.alpha-matter",
+          "howto.battery",
+          "howto.energy",
+          "howto.action-bar",
+          "howto.battlegrounds",
+          "howto.fleet-structs",
+          "howto.planetary-structs"
+        ]
+      },
+      {
+        "title": "전투 기초",
+        "ids": [
+          "howto.weapon-types",
+          "howto.counter-attacks",
+          "howto.defending-structs"
+        ]
+      },
+      {
+        "title": "습격",
+        "ids": [
+          "howto.raids-defense",
+          "howto.raids-offense",
+          "howto.planetary-defenses"
+        ]
+      }
+    ],
+    "codex": [
+      {
+        "title": "은하의 역사",
+        "ids": [
+          "codex.alpha-star-council",
+          "codex.alpha-matter-and-galactic-development",
+          "codex.history-of-alpha-mining",
+          "codex.pre-alpha-species",
+          "codex.naros-3-incident",
+          "codex.hoag-incident",
+          "codex.alpha-mining-and-colonization",
+          "codex.alpha-matter-and-the-black-market",
+          "codex.raids-and-alpha-base-defense",
+          "codex.keldar-insurgency"
+        ]
+      },
+      {
+        "title": "과학과 기술",
+        "ids": [
+          "codex.alpha-matter",
+          "codex.space-distortion-field",
+          "codex.smart-weapons",
+          "codex.space-distortion-shell",
+          "codex.ballistic-weapons",
+          "codex.space-distortion-drive",
+          "codex.signal-jamming",
+          "codex.kinetic-shields",
+          "codex.alpha-relay-web",
+          "codex.alpha-base"
+        ]
+      },
+      {
+        "title": "구조체 연합",
+        "ids": [
+          "codex.overview",
+          "codex.first-contact",
+          "codex.civilization-governance",
+          "codex.structs-culture",
+          "codex.structs-sentience",
+          "codex.structs-military"
+        ]
+      },
+      {
+        "title": "구조체 모델",
+        "ids": [
+          "codex.command-ship",
+          "codex.ls-0-laser-sword-ore-extractor",
+          "codex.gr-3-greybox-ore-refinery"
+        ]
+      }
+    ]
+  },
+  "titles": {
+    "howto.structs-basics": "구조체 기본",
+    "howto.alpha-matter": "알파 매터",
+    "howto.battery": "배터리",
+    "howto.energy": "에너지",
+    "howto.action-bar": "액션 바",
+    "howto.battlegrounds": "전장",
+    "howto.fleet-structs": "함대 구조체",
+    "howto.planetary-structs": "행성 구조체",
+    "howto.weapon-types": "무기 종류",
+    "howto.counter-attacks": "반격",
+    "howto.defending-structs": "구조체 방어",
+    "howto.raids-defense": "습격: 방어",
+    "howto.raids-offense": "습격: 공격",
+    "howto.planetary-defenses": "행성 방어력",
+    "codex.alpha-star-council": "알파 항성 위원회",
+    "codex.alpha-matter-and-galactic-development": "알파 매터와 은하 문명의 발전",
+    "codex.history-of-alpha-mining": "알파 채굴의 역사",
+    "codex.pre-alpha-species": "알파 이전 종족",
+    "codex.naros-3-incident": "나로스-3 사건",
+    "codex.hoag-incident": "호그 사건",
+    "codex.alpha-mining-and-colonization": "알파 채굴과 식민지화",
+    "codex.alpha-matter-and-the-black-market": "알파 매터와 암시장",
+    "codex.raids-and-alpha-base-defense": "습격과 알파 기지 방어",
+    "codex.keldar-insurgency": "켈다르 봉기",
+    "codex.alpha-matter": "알파 매터",
+    "codex.space-distortion-field": "공간 왜곡장",
+    "codex.smart-weapons": "스마트 무기",
+    "codex.space-distortion-shell": "공간 왜곡 셸",
+    "codex.ballistic-weapons": "탄도 무기",
+    "codex.space-distortion-drive": "공간 왜곡 드라이브",
+    "codex.signal-jamming": "신호 교란",
+    "codex.kinetic-shields": "운동 에너지 방어막",
+    "codex.alpha-relay-web": "알파 중계망",
+    "codex.alpha-base": "알파 기지",
+    "codex.overview": "개요",
+    "codex.first-contact": "최초 접촉",
+    "codex.civilization-governance": "문명과 통치",
+    "codex.structs-culture": "문화",
+    "codex.structs-sentience": "지각",
+    "codex.structs-military": "군사",
+    "codex.command-ship": "ST-21 \"Spearpoint\" 지휘함",
+    "codex.ls-0-laser-sword-ore-extractor": "LS-0 \"Laser Sword\" 광석 추출기",
+    "codex.gr-3-greybox-ore-refinery": "GR-3 \"Greybox\" 광석 정제소",
+    "codex.field-generator": "MG-4 \"Magenta\" 필드 발전기",
+    "codex.t70-shieldwall-orbital-shield-generator": "T70 \"Shieldwall\" 궤도 방어막 생성기",
+    "codex.ob-6-observer-jamming-satellite": "OB-6 \"Observer\" 재밍 위성",
+    "codex.hs-99-hardshell-ore-bunker": "HS-99 \"Hardshell\" 광석 벙커",
+    "codex.lk-7-lookout-planetary-defense-cannon": "LK-7 \"Lookout\" 행성 방어포",
+    "codex.hs-5-homestead-continental-power-plant": "HS-5 \"Homestead\" 대륙 발전소",
+    "codex.cs-8-constellation-world-engine": "CS-8 \"Constellation\" 월드 엔진",
+    "codex.ct-c-cataclysm-battleship": "CT-C \"Cataclysm\" 전함",
+    "codex.gb-1-gambit-starfighter": "GB-1 \"Gambit\" 스타파이터",
+    "codex.sk-4-skylight-frigate": "SK-4 \"Skylight\" 프리깃",
+    "codex.sq-11-squall-pursuit-fighter": "SQ-11 \"Squall\" 추격 전투기",
+    "codex.rt-4-rolling-thunder-stealth-bomber": "RT-4 \"Rolling Thunder\" 스텔스 폭격기",
+    "codex.skmr-skimmer-high-altitude-interceptor": "SKMR \"Skimmer\" 고고도 요격기",
+    "codex.ac-4-archer-mobile-artillery": "AC-4 \"Archer\" 자주포",
+    "codex.br-9-breakaway-tank": "BR-9 \"Breakaway\" 탱크",
+    "codex.lg-5-longshot-sam-launcher": "LG-5 \"Longshot\" SAM 발사대",
+    "codex.hd-44-hydra-ocean-cruiser": "HD-44 \"Hydra\" 해양 순양함",
+    "codex.kr-3-kraken-destroyer": "KR-3 \"Kraken\" 구축함",
+    "codex.lv-2-leviathan-submersible": "LV-2 \"Leviathan\" 잠수함"
+  }
+}

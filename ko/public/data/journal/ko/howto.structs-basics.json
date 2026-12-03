@@ -1,0 +1,37 @@
+{
+  "id": "howto.structs-basics",
+  "title": "구조체 기본",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "구조체는 우주를 무대로 한 전략 게임입니다. 플레이어는 은하 문명의 연료인 알파 매터를 확보하는 임무를 띤 첨단 기계 종족, 구조체를 지휘합니다."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-ore.png",
+      "width": 36,
+      "text": "이 행성 저 행성을 오가며 알파 기지를 세우고 알파 광석을 수확하세요."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defender-32.png",
+      "width": 32,
+      "text": "구조체 군대를 키워 플레이어 간 전투에서 습격자로부터 알파 기지를 지키세요."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/attacker-32.png",
+      "width": 32,
+      "text": "적 플레이어를 습격해 알파 광석을 훔치세요."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-matter.png",
+      "width": 36,
+      "text": "광석을 알파 매터로 정제한 다음, 길드 리액터에 주입해 군대의 연료로 쓰고 길드의 성장을 이끄세요."
+    }
+  ]
+}

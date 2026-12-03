@@ -22,7 +22,7 @@ const PUBLIC_DIRS = [
 
 // Upstream's public/ is served by PHP: skip the front controller, Apache's
 // rules and anything a local upstream build left there (ours replace them).
-const SKIP = /^(index\.php|\.htaccess|data\/|js\/(index|test|sectorBlitz|vendors-)|js\/manifest\.json|js\/workers\/)|(^|\/)\.DS_Store$/;
+const SKIP = /^(index\.php|\.htaccess|data\/(?!journal\/)|js\/(index|test|sectorBlitz|vendors-)|js\/manifest\.json|js\/workers\/)|(^|\/)\.DS_Store$/;
 
 // The Korean runtime runs first in every page's bundle.
 const KO_RUNTIME = path.join(__dirname, 'ko/runtime/index.js');

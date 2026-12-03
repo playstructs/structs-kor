@@ -2,6 +2,7 @@
   "$keep": [
     "Fleet",
     "Guild",
-    "Account"
+    "Account",
+    "Journal"
   ]
 }

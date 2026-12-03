@@ -1,0 +1,6 @@
+{
+  "$keep": [
+    "Map dialogue withdrawn because the map was covered",
+    "Map dialogue interrupted by another dialogue"
+  ]
+}

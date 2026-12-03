@@ -1,0 +1,14 @@
+{
+  "$keep": [
+    "Command Ship",
+    "Ore Extractor",
+    "Ore Refinery",
+    "Planetary Defense Cannon",
+    "Destroyer",
+    "Starfighter",
+    "Tank",
+    "Frigate",
+    "Pursuit Fighter",
+    "Mobile Artillery"
+  ]
+}

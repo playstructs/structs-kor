@@ -1,0 +1,30 @@
+{
+  "id": "howto.planetary-structs",
+  "title": "행성 구조체",
+  "blocks": [
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/extractor-icon.png",
+      "width": 32,
+      "text": "**행성 구조체**는 추출기나 정제소처럼 행성에 세우는 알파 기지를 이루는 영구 시설입니다."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cannons-icon.png",
+      "width": 32,
+      "text": "행성 구조체는 자원 확보, 방어 강화, 에너지 생산 등 다양한 **역할**을 맡습니다."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/beacon-icon.png",
+      "width": 32,
+      "text": "행성 구조체는 **행성 비컨**이 있는 칸에만 배치할 수 있습니다."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cmd-icon.png",
+      "width": 32,
+      "text": "새 알파 기지를 세우러 지휘함이 **떠나도** 행성 구조체는 남습니다."
+    }
+  ]
+}

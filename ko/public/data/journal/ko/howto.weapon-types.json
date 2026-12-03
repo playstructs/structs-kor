@@ -1,0 +1,39 @@
+{
+  "id": "howto.weapon-types",
+  "title": "무기 종류",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "구조체의 무기는 두 종류가 있습니다."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/ballistic-weapon.png",
+      "width": 24,
+      "text": "**탄도 무기**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/smart-weapon.png",
+      "width": 24,
+      "text": "**스마트 무기**"
+    },
+    {
+      "type": "p",
+      "text": "일부 구조체에는 특정 종류의 공격을 무력화하는 **방어 능력**이 있습니다. 값비싼 실수를 피하려면 무기 종류를 잘 살피세요."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/signal-jamming-example.png",
+      "width": 128,
+      "side": "right",
+      "text": "[[예시:]] 적 전함을 **스마트 무기**로 공격합니다. 적 전함은 **신호 교란** 능력으로 방어에 성공해 피해를 피합니다."
+    }
+  ]
+}

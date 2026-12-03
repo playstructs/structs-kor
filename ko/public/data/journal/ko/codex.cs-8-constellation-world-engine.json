@@ -1,0 +1,14 @@
+{
+  "id": "codex.cs-8-constellation-world-engine",
+  "title": "CS-8 \"Constellation\" 월드 엔진",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "CS-8 “Constellation” 월드 엔진은 행성 식민지 전체의 수요를 감당하도록 설계된 알파 매터 발전기입니다."
+    },
+    {
+      "type": "p",
+      "text": "현재 구할 수 있는 알파 매터 발전기 중 효율이 가장 높지만, 그럼에도 CS-8은 운영 비용을 충당하려면 더 많은 알파 매터를 주입해야 합니다. 이 때문에 Constellation은 해적은 물론 정치적 동기의 테러 공격에도 탐나는 표적이 됩니다."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "howto.energy",
+  "title": "에너지",
+  "blocks": [
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/power-info.png",
+      "width": 108,
+      "side": "right",
+      "text": "모든 구조체는 작동하려면 **에너지**가 필요합니다. 구조체에 공급할 에너지가 부족하면, 부족분이 해소될 때까지 병력이 작동하지 않습니다. 현재 **에너지 사용량과 공급량**은 HUD 왼쪽 위에서 볼 수 있습니다."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/guild-icon.png",
+      "width": 24,
+      "text": "모든 길드는 길드원에게 에너지를 공급합니다. 공급량은 수요와 공급 등 여러 요인에 따라 달라집니다."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-matter.png",
+      "width": 36,
+      "text": "플레이어는 길드 리액터에 알파 매터를 주입해 자신의 에너지 공급량을 직접 늘릴 수 있습니다."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/generator.png",
+      "width": 24,
+      "text": "알파 매터를 소모해 에너지 공급량을 늘리는 **발전기**를 건설할 수도 있습니다."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/power-switch.png",
+      "width": 36,
+      "text": "쓰지 않는 구조체를 **정지**하여 에너지 사용량을 관리하세요."
+    }
+  ]
+}

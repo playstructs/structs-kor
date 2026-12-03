@@ -26,7 +26,7 @@ const filters = args.filter(arg => !arg.startsWith('--'));
 
 const keep = new Set(JSON.parse(fs.readFileSync(path.join(__dirname, 'keep.json'), 'utf8')));
 
-const SCAN_SKIP = /^js\/(ts|tests|vendor)\//;
+const SCAN_SKIP = /^js\/(ts|tests|vendor|i18n\/en)\//;
 
 function walk(dir, out = []) {
   for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
@@ -210,14 +210,21 @@ if (fs.existsSync(ART_RECORD) && !filters.length) {
   }
 }
 
+// webapp's keyed copy and its Journal, translated beside the English (content.cjs).
+if (!filters.length || filters.some(filter => /i18n|journal|copy/.test(filter))) {
+  const content = require('./content.cjs').check(keep);
+  for (const name of Object.keys(content)) (report[name] ??= []).push(...content[name]);
+}
+
 if (asJson) {
   console.log(JSON.stringify(report, null, 2));
 } else {
   for (const {file, text} of report.stale) console.log(`stale        ${file}: ${JSON.stringify(text)}`);
   for (const file of report.orphans) console.log(`orphan       ko/strings/${file}.json (upstream file removed)`);
+  for (const {file, text, problem} of report.mismatches ?? []) console.log(`mismatch     ${file}: ${problem}: ${text}`);
   for (const {file, line, text} of report.untranslated) console.log(`untranslated ${file}:${line}: ${text}`);
-  console.log(`\n${report.stale.length} stale, ${report.orphans.length} orphaned, ${report.untranslated.length} untranslated`);
+  console.log(`\n${report.stale.length} stale, ${report.orphans.length} orphaned, ${(report.mismatches ?? []).length} mismatched, ${report.untranslated.length} untranslated`);
 }
 
-const failed = report.stale.length + report.orphans.length + report.untranslated.length > 0;
+const failed = report.stale.length + report.orphans.length + (report.mismatches ?? []).length + report.untranslated.length > 0;
 process.exit(strict && failed ? 1 : 0);
