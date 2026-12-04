@@ -72,6 +72,8 @@ const tokens = text => multiset([
   ...[...text.matchAll(/{[^{}]*}/g)].map(([token]) => token),
   ...Array(text.split('**').length - 1).fill('**'),
   ...Array(text.split('[[').length - 1).fill('[['),
+  // [[term|tip]]: a tooltip where the English has one (its tip is plain text).
+  ...[...text.matchAll(/\[\[[^\]|]*\|/g)].map(() => '[[|'),
   ...Array(text.split(']]').length - 1).fill(']]'),
   ...Array(text.split('\n\n').length - 1).fill('¶'),
 ]);
