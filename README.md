@@ -2,7 +2,7 @@
 
 The [structs-webapp](https://github.com/playstructs/structs-webapp) game
 client, in Korean. structs-webapp is a git submodule (`structs-webapp/`, following its
-`objectives` branch: the Performance Review, the Journal and the ticker) and its client is built as it is: its own JavaScript, page,
+`main` branch) and its client is built as it is: its own JavaScript, page,
 styles and art, with its webpack configuration as the starting point. What this
 repository adds is the Korean overlay in [`ko/`](ko/README.md), applied while
 webpack reads webapp's sources. Nothing in the submodule is edited, so a newer
@@ -69,7 +69,7 @@ replaces SN Corp wherever sign-up and the tutorial name the company.
 
 ## The Performance Review and the Journal
 
-The objectives branch looks its newer text up by key (`js/i18n/Copy.js`) and
+structs-webapp looks its newer text up by key (`js/i18n/Copy.js`) and
 reads the Journal from `/data/journal/<language>/`. The page is always in
 Korean (`ko/patches.cjs`): `ko/copy/` holds the keyed copy and
 `ko/public/data/journal/ko/` the Journal (How to Play and the Codex),
