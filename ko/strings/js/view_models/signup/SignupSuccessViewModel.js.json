@@ -1,6 +1,7 @@
 {
   "pageHeader.pageLabel = 'Success!';": "pageHeader.pageLabel = '성공!';",
   ">Success!</span>": ">성공!</span>",
-  "<div>Your account has been created. Keep your Recovery Key safe; you will need it if you lose access to your account.</div>": "<div>계정이 생성되었습니다.</div>",
-  ">Return To Game</button>": ">게임으로 돌아가기</button>"
+  "'SN.Corporation'": "'우주상사'",
+  "<div>Keep your Recovery Key safe; you will need it if you lose access to your account.</div>": "<div>계정이 생성되었습니다.</div>",
+  ">Continue</button>": ">계속</button>"
 }

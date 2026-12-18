@@ -125,6 +125,9 @@ with it.
 | Galactic Codex | 은하 백과 |
 | Hoag (System) / Trydor | 호그 (항성계) / 트라이도르 |
 | Play Structs | 게임 시작 |
+| Permanent Record | 영구 인사 기록 |
+| Employee Assimilation Committee | 직원 동화 추진 위원회 |
+| Hardware configuration (profile picture) | 하드웨어 구성 |
 
 Struct names (the same as `runtime/terms.json`): 지휘함, 전함, 스타파이터,
 프리깃, 추격 전투기, 스텔스 폭격기, 고고도 요격기, 자주포, 탱크, SAM 발사대,

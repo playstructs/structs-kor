@@ -5,5 +5,6 @@
   ">What is my Recovery Key?</a>": ">복구 키가 무엇인가요?</a>",
   "<span>Recovery Key</span>": "<span>복구 키</span>",
   "placeholder=\"word word word ...\"": "placeholder=\"단어 단어 단어 ...\"",
-  ">Next</button>": ">다음</button>"
+  ">Next</button>": ">다음</button>",
+  "data-sui-tooltip=\"Enter all twelve words of your Recovery Key, separated by spaces.\"": "data-sui-tooltip=\"복구 키의 12단어를 모두 띄어 써서 입력하세요.\""
 }

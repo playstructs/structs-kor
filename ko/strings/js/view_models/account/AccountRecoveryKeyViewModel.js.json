@@ -1,0 +1,8 @@
+{
+  "The key below belongs to this device, not to your account, and can only recover your account with this device's permissions.": "아래 키는 계정이 아니라 이 기기의 키이며, 이 기기의 권한으로만 계정을 복구할 수 있습니다.",
+  "Your account's Recovery Key is still the 12 words created when you signed up.": "계정의 복구 키는 여전히 가입할 때 만든 12단어입니다.",
+  "If you logged in here with your Recovery Key, that is the one to keep safe.": "이 기기에 복구 키로 로그인했다면, 안전하게 보관해야 할 것은 그 복구 키입니다.",
+  "'Recovery Key'": "'복구 키'",
+  "<div>Write down your 12-word Recovery Key and keep it in a safe place. You will need this Key to recover your account if you log out or clear your browser cache.</div>": "<div>12단어 복구 키를 적어서 안전한 곳에 보관하세요. 로그아웃하거나 브라우저 캐시를 지운 뒤 계정을 되찾으려면 이 키가 필요합니다.</div>",
+  ">Learn More About Recovery Keys</a>": ">복구 키 자세히 알아보기</a>"
+}

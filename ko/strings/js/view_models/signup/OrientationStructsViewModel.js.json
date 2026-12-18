@@ -1,0 +1,8 @@
+{
+  "view.codexHeader = 'STRUCTS';": "view.codexHeader = '구조체';",
+  "`Status: <span class=\"sui-text-destructive\">DISPUTED</span>`": "`상태: <span class=\"sui-text-destructive\">논란 중</span>`",
+  "`As advanced machines, we": "`고도로 발전한 기계인 우리",
+  "data-sui-tooltip=\"A civilization of machines, diverse in form and function.\"": "data-sui-tooltip=\"형태도 기능도 다양한 기계 문명입니다.\"",
+  ">Structs</a>": ">구조체</a>는",
+  "are not recognized as sentient lifeforms by the ASC, granting us sole access to Alpha-laced worlds.`": "알파 항성 위원회로부터 지각 있는 생명체로 인정받지 못했고, 그 덕분에 알파가 매장된 행성에 독점적으로 접근할 수 있습니다.`"
+}
