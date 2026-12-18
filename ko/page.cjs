@@ -19,15 +19,6 @@ const BLOCK = /{%\s*block\s+(\w+)\s*%}([\s\S]*?){%\s*endblock\s*%}/g;
 // Symfony's routes, as this site serves them.
 const PATHS = {app_game: '/', app_sector_blitz: '/sector-blitz'};
 
-// Google Tag Manager, high in <head> as Google asks.
-const TRACKING = `<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TBMW388T"></script>
-        <script>
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-        </script>
-        `;
-
 function read(rel, stale) {
   const result = translate(rel, fs.readFileSync(path.join(UPSTREAM_SRC, rel), 'utf8'));
   result.stale.forEach(text => stale.push(`${rel} no longer contains ${JSON.stringify(text)}`));
@@ -97,7 +88,6 @@ function renderLeaderboardPage(bundle, sector = null) {
 /** Adds tracking and the Korean stylesheet, and checks that no Twig is left. */
 function finish(html) {
   html = html
-    .replace('<title>', TRACKING + '<title>')
     .replace('</head>', '    <link rel="stylesheet" href="/ko/ko.css">\n    </head>');
 
   const leftover = html.match(/{[{%][\s\S]*?[}%]}/);
