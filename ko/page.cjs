@@ -57,7 +57,7 @@ function hasLeaderboard() {
  */
 function leaderboardSectors() {
   const controller = fs.readFileSync(path.join(UPSTREAM_SRC, LEADERBOARD_CONTROLLER), 'utf8');
-  const requirement = controller.match(/'\/sector-blitz\/{sector}'[^\n]*'sector'\s*=>\s*'([\d|]+)'/);
+  const requirement = controller.match(/\bSECTOR\s*=\s*'([\d|]+)'/);
   if (!requirement) {
     throw new Error(`ko: page: no sector requirement in ${LEADERBOARD_CONTROLLER}`);
   }
@@ -79,6 +79,11 @@ function renderLeaderboardPage(bundle, sector = null) {
       return PATHS[name];
     })
     .replace(/{{\s*sector\s*\?\?\s*''\s*}}/g, sector ?? '')
+    // These pages are the latest contest's. webapp also serves one contest at
+    // /sector-blitz/contest/{contest}, a page per contest that a static site
+    // can't list ahead of time.
+    .replace(/{{\s*contest\s*\?\?\s*''\s*}}/g, '')
+    .replace(/{{\s*contest\s*\?\s*path\('app_sector_blitz_contest',\s*{contest:\s*contest}\)\s*:\s*path\('app_sector_blitz'\)\s*}}/g, PATHS.app_sector_blitz)
     .replace(/{{\s*asset\('js\/sectorBlitz\.js',\s*'webpack'\)\s*}}/g, '/' + bundle));
 
   const dependencies = [LEADERBOARD, LEADERBOARD_CONTROLLER].map(rel => path.join(UPSTREAM_SRC, rel));
