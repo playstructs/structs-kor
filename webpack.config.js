@@ -7,7 +7,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const webpack = require('webpack');
 const {UPSTREAM_SRC} = require('./ko/translate.cjs');
-const {renderPage, hasLeaderboard, leaderboardSectors, renderLeaderboardPage} = require('./ko/page.cjs');
+const {renderPage, hasLeaderboard, leaderboardSectors, renderLeaderboardPage, renderContestPage} = require('./ko/page.cjs');
 
 const upstreamConfigFile = path.join(UPSTREAM_SRC, 'webpack.config.js');
 if (!fs.existsSync(upstreamConfigFile)) {
@@ -95,6 +95,9 @@ class KoSitePlugin {
           for (const sector of leaderboardSectors()) {
             emitPage(`sector-blitz/${sector}/index.html`, renderLeaderboardPage(leaderboard, sector));
           }
+          // One contest's leaderboard, /sector-blitz/contest/{contest}: read from the
+          // address by the page a static host serves where it has no file.
+          emitPage('404.html', renderContestPage(leaderboard));
         }
       });
     });
@@ -160,6 +163,8 @@ module.exports = (env, argv) => {
     devServer: {
       port: 5180,
       static: false,
+      // As GitHub Pages does: 404.html wherever there is no file.
+      historyApiFallback: {index: '/404.html'},
       hot: false,
       liveReload: true,
       client: {overlay: {errors: true, warnings: false}},
